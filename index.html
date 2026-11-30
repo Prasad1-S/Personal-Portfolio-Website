@@ -6,329 +6,298 @@
   This source code and its content may not be copied, reproduced,
   or redistributed, in whole or in part, without permission.
 -->
-<meta charset="UTF-8">
-<title>Subhojeet Prasad</title>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subhojeet Prasad | Backend Developer – Spring Boot, Node.js, Java, PostgreSQL</title>
+<meta name="description" content="I'm Subhojeet Prasad, a backend developer from Kolkata, India. I build secure REST APIs, MCP servers and database-driven systems with Spring Boot, Java, Node.js and PostgreSQL. Co-founder of Lantern Studio. Open to backend internships and freelance work.">
+<meta name="author" content="Subhojeet Prasad">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f8fbff">
+<link rel="canonical" href="https://subhojeetprasad.com/">
+<link rel="icon" type="image/png" href="profile.png">
+<link rel="apple-touch-icon" href="profile.png">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Subhojeet Prasad">
+<meta property="og:title" content="Subhojeet Prasad | Backend Developer">
+<meta property="og:description" content="Backend developer building secure REST APIs, MCP servers and PostgreSQL-backed systems with Spring Boot, Java and Node.js. Co-founder of Lantern Studio.">
+<meta property="og:url" content="https://subhojeetprasad.com/">
+<meta property="og:image" content="https://subhojeetprasad.com/og-image.png">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Subhojeet Prasad | Backend Developer">
+<meta name="twitter:description" content="Backend developer building secure REST APIs and database-driven systems with Spring Boot, Java, Node.js and PostgreSQL.">
+<meta name="twitter:image" content="https://subhojeetprasad.com/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://subhojeetprasad.com/#person","name":"Subhojeet Prasad","url":"https://subhojeetprasad.com/","jobTitle":"Backend Developer","description":"Backend developer specialising in REST APIs, Spring Boot, Java, Node.js and PostgreSQL. Co-founder of Lantern Studio.","email":"mailto:subhojeetprasad123@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Kolkata","addressRegion":"West Bengal","addressCountry":"IN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Gargi Memorial Institute of Technology"},"worksFor":{"@type":"Organization","name":"Lantern Studio","url":"https://lanternstudio.in"},"knowsAbout":["Backend development","REST API design","Spring Boot","Java","Node.js","Express.js","PostgreSQL","MySQL","Authentication and authorization","OAuth","System design","Model Context Protocol","FHIR"],"sameAs":["https://github.com/Prasad1-S","https://linkedin.com/in/subhojeetprasad","https://leetcode.com/u/Prasad_jii/"]},
+{"@type":"WebSite","@id":"https://subhojeetprasad.com/#website","url":"https://subhojeetprasad.com/","name":"Subhojeet Prasad – Backend Developer Portfolio","inLanguage":"en","publisher":{"@id":"https://subhojeetprasad.com/#person"}}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-
-  * { box-sizing: border-box; }
-
-  body {
-    font-family: 'VT323', monospace;
-    font-size: 20px;
-    max-width: 760px;
-    margin: 30px auto 80px auto;
-    padding: 0 16px;
-    color: #101010;
-    background: #eeeeee;
-    background-image:
-      linear-gradient(#e4e4e4 1px, transparent 1px),
-      linear-gradient(90deg, #e4e4e4 1px, transparent 1px);
-    background-size: 24px 24px;
-    line-height: 1.4;
-  }
-
-  h1, h2, h3, .btn, nav a {
-    font-family: 'Press Start 2P', monospace;
-  }
-
-  /* ---- header ---- */
-
-  header {
-    background: #ffffff;
-    border: 3px solid #000;
-    box-shadow: 6px 6px 0 #000;
-    padding: 18px 20px;
-    margin-bottom: 20px;
-  }
-
-  h1 {
-    font-size: 22px;
-    margin: 0 0 10px 0;
-    line-height: 1.5;
-  }
-
-  .tagline {
-    font-size: 20px;
-    color: #333;
-    margin: 0 0 16px 0;
-  }
-
-  /* ---- beveled pixel buttons ---- */
-
-  .btn, nav a, .linkbtn {
-    display: inline-block;
-    font-size: 11px;
-    text-decoration: none;
-    color: #000;
-    background: #d4d0c8;
-    border-top: 2px solid #fff;
-    border-left: 2px solid #fff;
-    border-right: 2px solid #6b6b6b;
-    border-bottom: 2px solid #6b6b6b;
-    padding: 8px 10px;
-    margin: 3px 4px 3px 0;
-    box-shadow: 1px 1px 0 #000;
-  }
-
-  .btn:active, nav a:active, .linkbtn:active {
-    border-top: 2px solid #6b6b6b;
-    border-left: 2px solid #6b6b6b;
-    border-right: 2px solid #fff;
-    border-bottom: 2px solid #fff;
-    transform: translate(1px, 1px);
-    box-shadow: none;
-  }
-
-  .btn:hover, nav a:hover, .linkbtn:hover {
-    background: #e2ded6;
-  }
-
-  .contact-row, .link-row {
-    display: flex;
-    flex-wrap: wrap;
-  }
-
-  /* ---- nav ---- */
-
-  nav {
-    background: #ffffff;
-    border: 3px solid #000;
-    box-shadow: 6px 6px 0 #000;
-    padding: 14px 16px;
-    margin-bottom: 28px;
-    display: flex;
-    flex-wrap: wrap;
-  }
-
-  nav a { font-size: 10px; }
-
-  /* ---- sections ---- */
-
-  section {
-    background: #ffffff;
-    border: 3px solid #000;
-    box-shadow: 6px 6px 0 #000;
-    padding: 20px 22px;
-    margin-bottom: 26px;
-  }
-
-  h2 {
-    font-size: 14px;
-    margin: 0 0 18px 0;
-    padding-bottom: 10px;
-    border-bottom: 3px dashed #000;
-  }
-
-  h2::before { content: "// "; color: #888; }
-
-  h3 {
-    font-size: 13px;
-    margin: 0 0 4px 0;
-  }
-
-  .meta {
-    color: #444;
-    font-size: 17px;
-    margin: 0 0 8px 0;
-    font-style: italic;
-  }
-
-  .entry {
-    margin-bottom: 22px;
-    padding-left: 12px;
-    border-left: 3px solid #000;
-  }
-
-  .entry:last-child { margin-bottom: 0; }
-
-  ul {
-    list-style: none;
-    margin: 6px 0 10px 0;
-    padding: 0;
-  }
-
-  li {
-    margin-bottom: 6px;
-    padding-left: 22px;
-    position: relative;
-  }
-
-  li::before {
-    content: "\25AA";
-    position: absolute;
-    left: 0;
-    color: #000;
-  }
-
-  .skill-row { margin-bottom: 10px; }
-  .skill-row b {
-    font-family: 'Press Start 2P', monospace;
-    font-size: 10px;
-    display: block;
-    margin-bottom: 4px;
-  }
-
-  footer {
-    text-align: center;
-    font-size: 16px;
-    color: #555;
-    margin-top: 10px;
-  }
-
-  footer .btn { margin-top: 10px; }
-
-  @media (max-width: 480px) {
-    h1 { font-size: 16px; }
-    h2 { font-size: 11px; }
-    h3 { font-size: 11px; }
-  }
-
+:root{--bg:#f8fbff;--card:#fff;--ink:#0f1b33;--mute:#56657f;--line:#e0e8f5;--chip:#eef4ff;--accent:#2f6df6;--accent-d:#2257d6;--warm:#f5a04a;--warm-soft:#fff1e0;--ph:#eef3fc;--ph-ink:#8497b9;
+--serif:"Instrument Serif","Times New Roman",serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+svg.i{width:1.15em;height:1.15em;overflow:visible;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+svg.f{fill:currentColor;stroke:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+h2{font-family:var(--serif);font-weight:400;font-size:2.1rem;letter-spacing:-.01em;line-height:1.1;margin-bottom:28px}
+section{padding:56px 0;border-top:2px dotted #d3ddef}
+.ph{background:var(--ph);border:1.5px dashed #c3d1ea;color:var(--ph-ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-size:.8rem;font-weight:500}
+.gem{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;text-decoration:none;font:500 1rem var(--sans);color:#fff;padding:13px 30px;border-radius:999px;border:1px solid var(--accent-d);background:linear-gradient(180deg,#5b93fa,#2f6df6 55%,#2559d8);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -2px 4px rgba(10,30,120,.22),0 8px 16px -8px rgba(47,109,246,.6);transition:transform .15s}
+.gem::before{content:"";position:absolute;inset:0 0 50%;background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,0))}
+.gem::after{content:"";position:absolute;top:0;bottom:0;width:35%;left:-50%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s}
+.gem:hover{transform:translateY(-2px)}
+.gem:hover::after{left:130%}
+.gem:active{transform:translateY(1px)}
+.gem>*{position:relative;z-index:1}
+.gem.pearl{color:var(--accent-d);border-color:#d3e0f7;padding:0;width:46px;height:46px;flex:none;background:linear-gradient(180deg,#fff,#eef4ff);box-shadow:inset 0 1px 0 #fff,inset 0 -2px 3px rgba(47,109,246,.12),0 6px 12px -8px rgba(47,109,246,.6)}
+.gem.pearl::before{display:none}
+.gem.pearl:hover{border-color:var(--warm)}
+.gem.pearl.wide{width:auto;padding:0 22px;font:500 .95rem var(--sans);white-space:nowrap}
+.gem.round{width:56px;height:56px;padding:0;border-radius:50%;flex:none}
+.cover{position:relative;height:clamp(220px,30vw,360px);overflow:hidden;background:#eef3fc url("bg.png") center/cover no-repeat}
+.cover .quote{position:absolute;inset:0 0 40px;display:grid;place-items:center;font:italic 400 clamp(1.7rem,4.4vw,2.8rem)/1.1 var(--serif);text-align:center;padding:0 24px}
+.hero{margin-top:-64px;position:relative}
+.avatar{width:128px;height:128px;border-radius:50%;padding:5px;background:conic-gradient(from 200deg,var(--warm),var(--accent),var(--warm));box-shadow:0 10px 24px -10px rgba(47,109,246,.5)}
+.avatar>img{width:100%;height:100%;display:block;object-fit:cover;border-radius:50%;border:4px solid var(--bg)}
+.hero h1{font:italic 400 3rem/1.05 var(--serif);margin:22px 0 4px}
+.role{color:var(--mute);font-size:1.05rem}
+.role b{color:var(--warm);font-weight:700;margin:0 4px}
+.socials{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 28px}
+.about{font-size:1.12rem;color:var(--mute);line-height:1.85;max-width:62ch;margin-bottom:14px}
+.about b{color:var(--ink);font-weight:500}
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+.chev{flex:none;box-sizing:content-box;width:16px;height:16px;padding:5px;border-radius:50%;background:var(--warm-soft);color:#c26d12;transition:transform .25s,background .2s}
+.chev:hover{background:#ffe2bd}
+details[open]>summary .chev{transform:rotate(180deg)}
+.exp summary{display:flex;gap:20px;align-items:flex-start;cursor:default}
+.exp .chev{cursor:pointer}
+.logo{width:60px;height:60px;border-radius:16px;flex:none;object-fit:contain;padding:5px;background:#fff;border:1px solid var(--line)}
+.exp h3{font-size:1.3rem;font-weight:500;line-height:1.3}
+.exp p.r{color:var(--mute)}
+.when{display:flex;align-items:center;gap:12px;color:var(--mute);margin-top:10px;font-size:.98rem}
+.body{padding:16px 0 0 80px;color:var(--mute);font-size:.98rem}
+.body ul{padding-left:18px;display:grid;gap:6px}
+.body .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.body .links a{color:var(--accent-d);font-weight:500;text-decoration:none}
+.body .links a:hover{text-decoration:underline}
+.grid{display:grid;gap:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:12px;box-shadow:0 16px 34px -24px rgba(47,109,246,.55)}
+.card .ph{display:block;width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:16px;border:0;background:var(--ph)}
+.card .in{padding:18px 10px 6px}
+.card .head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card h3{font-size:1.4rem;font-weight:500}
+.card .head a{color:var(--mute);display:grid;place-items:center;width:36px;height:36px;border-radius:50%}
+.card .head a:hover{color:var(--accent);background:var(--chip)}
+.card p.d{color:var(--mute);margin:8px 0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:3px 13px;border:1px solid var(--line);background:var(--chip);border-radius:999px;font-size:.9rem}
+.brief{margin-top:18px;border-top:1px solid var(--line)}
+.brief summary{display:flex;justify-content:space-between;align-items:center;padding:14px 0 4px;font-weight:500;color:var(--accent-d)}
+.brief ul{display:grid;gap:8px;padding:10px 0 4px 18px;color:var(--mute);font-size:.98rem}
+.lead{color:var(--mute);font-size:1.15rem;margin:-10px 0 28px;max-width:40ch}
+.skills{display:grid;gap:18px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px;box-shadow:0 16px 34px -26px rgba(47,109,246,.55)}
+.skill h3{font-size:1rem;font-weight:600;margin-bottom:10px}
+.read{display:block;text-decoration:none;color:inherit;padding:0 0 26px;border-bottom:1px solid var(--line)}
+.read h3{font-weight:400;font-size:1.25rem;line-height:1.45}
+.read small{display:block;margin-top:10px;color:var(--mute);letter-spacing:.05em;font-size:.82rem;text-transform:uppercase}
+.read:hover h3{color:var(--accent)}
+.list{display:grid;gap:14px;list-style:none}
+.list li{padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:18px;color:var(--mute)}
+.list b{color:var(--ink);font-weight:500}
+.cta{text-align:center}
+.cta p{font:italic 400 1.75rem/1.3 var(--serif);margin:0 auto 28px;max-width:26ch}
+.connect{text-align:center}
+.connect p{color:var(--mute);font-size:1.1rem;margin:-10px 0 24px}
+.connect .socials{justify-content:center;margin:0}
+footer{text-align:center;color:var(--mute);border-top:1px solid var(--line);padding:36px 0 96px}
+#top{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));opacity:0;pointer-events:none;transition:opacity .3s,transform .15s;z-index:5;line-height:0}
+#top.show{opacity:1;pointer-events:auto}
+#top svg{width:26px;height:26px;stroke-width:2.6}
+@media(min-width:960px){
+.wrap{max-width:1120px;padding:0 48px}
+.hero{margin-top:-72px}
+.hero h1{font-size:4rem}
+.avatar{width:148px;height:148px}
+section{padding:80px 0}
+.grid{grid-template-columns:repeat(3,1fr)}
+.skills{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:520px){.body{padding-left:0}.exp summary{gap:14px}.logo{width:52px;height:52px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
-<body>
+<body id="top-of-page">
 
-<header>
-  <h1>SUBHOJEET PRASAD</h1>
-  <p class="tagline">Lead Developer · Co-Founder, Lantern Studio · CS Student</p>
-  <div class="contact-row">
-    <a class="btn" href="mailto:subhojeetprasad123@gmail.com">✉ EMAIL</a>
-    <a class="btn" href="tel:+919091312993">☎ CALL</a>
-    <a class="btn" href="https://github.com/Prasad1-S">GITHUB</a>
-    <a class="btn" href="https://linkedin.com/in/subhojeetprasad">LINKEDIN</a>
-    <a class="btn" href="https://leetcode.com/u/Prasad_jii/">LEETCODE</a>
-  </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.400 20.400h-3.600v-5.600c0-1.300 0-3-1.800-3s-2.100 1.400-2.100 2.900v5.700H9.400V9h3.400v1.600c.5-.9 1.600-1.800 3.400-1.800 3.600 0 4.300 2.400 4.300 5.500zM5.300 7.400a2.100 2.100 0 1 1 0-4.100 2.100 2.100 0 0 1 0 4.100zM7.100 20.400H3.600V9h3.500zM22 0H2C.9 0 0 .9 0 2v20c0 1.100.9 2 2 2h20c1.100 0 2-.9 2-2V2c0-1.100-.9-2-2-2z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V6M6 12l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ne" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="cover">
+  <div class="quote">I build the backend that keeps everything else running.</div>
 </header>
 
-<nav>
-  <a href="#experience">EXPERIENCE</a>
-  <a href="#projects">PROJECTS</a>
-  <a href="#publications">PUBLICATIONS</a>
-  <a href="#achievements">ACHIEVEMENTS</a>
-  <a href="#skills">SKILLS</a>
-  <a href="#education">EDUCATION</a>
-</nav>
-
-<section id="experience">
-  <h2>EXPERIENCE</h2>
-  <div class="entry">
-    <h3>Lead Developer &amp; Co-Founder — Lantern Studio (formerly Orbyts)</h3>
-    <p class="meta">April 2026 to Present — Kolkata, WB (Remote)</p>
-    <ul>
-      <li>Co-founded a dev agency now rebranding from Orbyts to Lantern Studio, offering web development, AI agents, and automation services.</li>
-      <li>Serving as lead developer on a full client engagement: a 22-page site for a tax and compliance firm, covering the homepage, service pages, blog, legal pages, and SEO infrastructure.</li>
-      <li>Own technical delivery end-to-end — architecture, deployment (Cloudflare Pages), and integrations (contact forms, Google Business Profile).</li>
-    </ul>
-    <div class="link-row">
-      <a class="linkbtn" href="https://orbyts.tech">ORBYTS.TECH ↗</a>
-      <a class="linkbtn" href="https://lanternstudio.in">LANTERNSTUDIO.IN (SOON) ↗</a>
+<main class="wrap">
+  <div class="hero">
+    <div class="avatar"><img src="profile.png" alt="Subhojeet Prasad"></div>
+    <h1>Subhojeet Prasad</h1>
+    <p class="role">Backend Developer <b>·</b> Spring Boot <b>·</b> Node.js <b>·</b> REST APIs</p>
+    <div class="socials">
+      <a class="gem pearl" href="https://linkedin.com/in/subhojeetprasad" rel="me noopener" aria-label="LinkedIn"><svg class="i f" viewBox="0 0 24 24"><use href="#in"/></svg></a>
+      <a class="gem pearl" href="mailto:subhojeetprasad123@gmail.com" aria-label="Email"><svg class="i" viewBox="0 0 24 24"><use href="#mail"/></svg></a>
+      <a class="gem pearl" href="https://github.com/Prasad1-S" rel="me noopener" aria-label="GitHub"><svg class="i f" viewBox="0 0 24 24"><use href="#gh"/></svg></a>
     </div>
+    <p class="about"><b>I'm a backend developer from Kolkata, India.</b> I build secure REST APIs, database-driven systems and AI-powered services with Spring Boot, Java, Node.js and PostgreSQL.</p>
+    <p class="about">I care about the parts of software users never see: authorization rules, transactions, queues, and APIs that behave predictably under load. I'm the lead developer and co-founder at Lantern Studio, a CS student, and I'm looking for backend internships and freelance work.</p>
   </div>
-</section>
 
-<section id="projects">
-  <h2>PROJECTS</h2>
+  <section id="experience">
+    <h2>Backend Experience</h2>
+    <details class="exp" open><summary>
+      <img class="logo" src="lanternstudio.png" alt="Lantern Studio logo">
+      <div><h3>Lantern Studio (formerly Orbyts)</h3><p class="r">Lead Backend Developer &amp; Co-Founder | Kolkata, WB (Remote)</p>
+      <div class="when">April 2026 – Present <svg class="i chev" viewBox="0 0 24 24"><use href="#chev"/></svg></div></div></summary>
+      <div class="body"><ul>
+        <li>I co-founded a development agency, now rebranding from Orbyts to Lantern Studio, offering web development, AI agents and automation services.</li>
+        <li>I'm the lead developer on a full client engagement: a 22-page site for a tax and compliance firm covering the homepage, service pages, blog, legal pages and SEO infrastructure.</li>
+        <li>I own technical delivery end to end: architecture, deployment on Cloudflare Pages, and integrations such as contact forms and Google Business Profile.</li></ul>
+        <div class="links"><a href="https://orbyts.tech" rel="noopener">orbyts.tech ↗</a><a href="https://lanternstudio.in" rel="noopener">lanternstudio.in (soon) ↗</a></div>
+      </div>
+    </details>
+  </section>
 
-  <div class="entry">
-    <h3>Silent Handoff</h3>
-    <p class="meta">MCP-Based Clinical Shift Handoff Generation Server — Hackathon Build</p>
-    <ul>
-      <li>Engineered an MCP server pulling live FHIR R4 patient data into Groq's LLaMA 3.3 70B to auto-generate SBAR / IPASS / SOAP handoff briefs.</li>
-      <li>Built a deterministic, LOINC-grounded triage engine where the LLM can only escalate, never lower, the pre-calculated acuity floor.</li>
-      <li>Integrated NIH RxNav and ClinicalTrials.gov for verified drug-interaction checks and trial lookups, cutting hallucination risk.</li>
+  <section id="projects">
+    <h2>Backend Projects</h2>
+    <div class="grid">
+
+    <article class="card">
+      <img class="ph" src="silent-handoff.png" alt="Silent Handoff project preview">
+      <div class="in">
+        <div class="head"><h3>Silent Handoff</h3><a href="https://github.com/Prasad1-S/Silent-Handoff" rel="noopener" aria-label="Open Silent Handoff on GitHub"><svg class="i" viewBox="0 0 24 24"><use href="#ne"/></svg></a></div>
+        <p class="d">An MCP server for clinical shift handoff generation, built for a hackathon.</p>
+        <div class="tags"><span>MCP</span><span>FHIR R4</span><span>LLaMA 3.3 70B</span><span>Groq</span></div>
+        <details class="brief"><summary>Project highlights <svg class="i chev" viewBox="0 0 24 24"><use href="#chev"/></svg></summary>
+          <ul><li>I engineered an MCP (Model Context Protocol) server that pulls live FHIR R4 patient data into Groq's LLaMA 3.3 70B to generate SBAR, IPASS and SOAP handoff briefs.</li>
+          <li>I built a deterministic, LOINC-grounded triage engine where the LLM can only escalate, never lower, the pre-calculated acuity floor.</li>
+          <li>I integrated NIH RxNav and ClinicalTrials.gov for verified drug-interaction checks and trial lookups, reducing hallucination risk.</li></ul>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <img class="ph" src="docuvault.png" alt="Docu-Vault project preview">
+      <div class="in">
+        <div class="head"><h3>Docu-Vault</h3><a href="https://github.com/Prasad1-S/document-vcs" rel="noopener" aria-label="Open Docu-Vault on GitHub"><svg class="i" viewBox="0 0 24 24"><use href="#ne"/></svg></a></div>
+        <p class="d">An access-controlled, versioned document collaboration platform.</p>
+        <div class="tags"><span>OAuth</span><span>RBAC</span><span>Transactions</span><span>Sessions</span></div>
+        <details class="brief"><summary>Project highlights <svg class="i chev" viewBox="0 0 24 24"><use href="#chev"/></svg></summary>
+          <ul><li>I designed a role-based access model that enforces authorization at both the database and API layers to prevent unauthorized reads and writes.</li>
+          <li>I implemented transaction-driven versioning so document states stay consistent under concurrent updates.</li>
+          <li>I integrated OAuth authentication with server-side sessions for secure, scalable login and session persistence.</li></ul>
+        </details>
+      </div>
+    </article>
+
+    <article class="card">
+      <img class="ph" src="uptime-monitoring.png" alt="Uptime Monitoring System project preview">
+      <div class="in">
+        <div class="head"><h3>Uptime Monitoring System</h3><a href="https://github.com/Prasad1-S/uptime-monitoring-system" rel="noopener" aria-label="Open Uptime Monitoring System on GitHub"><svg class="i" viewBox="0 0 24 24"><use href="#ne"/></svg></a></div>
+        <p class="d">A real-time website availability and latency monitoring backend.</p>
+        <div class="tags"><span>TypeScript</span><span>Motia</span><span>BullMQ</span><span>SSE</span><span>Zod</span></div>
+        <details class="brief"><summary>Project highlights <svg class="i chev" viewBox="0 0 24 24"><use href="#chev"/></svg></summary>
+          <ul><li>I built a monitoring backend on Motia (TypeScript) with BullMQ-managed cron jobs that continuously check site availability and latency.</li>
+          <li>I implemented Server-Sent Events for live status streaming to a dashboard, with configurable failure-threshold alerts via webhook or email.</li>
+          <li>I designed Zod-validated REST APIs for monitor CRUD and persistent state management.</li></ul>
+        </details>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Backend Skills</h2>
+    <p class="lead">The stack I use to design, build and ship backend systems</p>
+    <div class="skills">
+      <div class="skill"><h3>Backend Development</h3><div class="tags"><span>Spring Boot</span><span>Node.js</span><span>Express.js</span><span>RESTful API Design</span><span>SSR</span></div></div>
+      <div class="skill"><h3>Languages</h3><div class="tags"><span>Java</span><span>Python</span><span>SQL</span><span>JavaScript</span></div></div>
+      <div class="skill"><h3>Databases</h3><div class="tags"><span>PostgreSQL</span><span>MySQL</span></div></div>
+      <div class="skill"><h3>System Design</h3><div class="tags"><span>Database Design</span><span>API Design</span><span>Caching Basics</span></div></div>
+      <div class="skill"><h3>Cloud &amp; AI</h3><div class="tags"><span>GCP</span><span>Dialogflow</span><span>Groq AI</span><span>Google ADK</span></div></div>
+      <div class="skill"><h3>Data &amp; Analytics</h3><div class="tags"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span></div></div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publication</h2>
+    <a class="read" href="https://jcmm.co.in/index.php/jcmm/article/view/248" rel="noopener">
+      <h3>Hierarchical Deep Learning Ensemble Framework for Multi-Class Rice Foliar Disease Diagnosis</h3>
+      <p class="about" style="margin:10px 0 0">I co-authored this ensemble framework for rice leaf disease diagnosis and ran a comparative analysis of 7 CNN architectures using transfer learning.</p>
+      <small>JCMM · Co-Author</small>
+    </a>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements &amp; Certifications</h2>
+    <ul class="list">
+      <li><b>Oracle Cloud Infrastructure AI — Associate</b> · October 2025</li>
+      <li><b>Python for Data Science, NPTEL — Topper, top 1%</b> · August 2025</li>
+      <li><b>Introduction to Machine Learning, NPTEL — Elite</b> · September 2025</li>
     </ul>
-    <div class="link-row"><a class="linkbtn" href="https://github.com/Prasad1-S/Silent-Handoff">VIEW PROJECT ↗</a></div>
-  </div>
+  </section>
 
-  <div class="entry">
-    <h3>Docu-Vault</h3>
-    <p class="meta">Access-Controlled Versioned Document Collaboration Platform</p>
-    <ul>
-      <li>Designed a role-aware access model enforcing authorization at the database and API layers to prevent unauthorized reads and writes.</li>
-      <li>Implemented transaction-driven versioning to maintain integrity of document states under concurrent updates.</li>
-      <li>Integrated OAuth-based authentication with server-side sessions for secure, scalable user auth and session persistence.</li>
-    </ul>
-    <div class="link-row"><a class="linkbtn" href="https://github.com/Prasad1-S/document-vcs">VIEW PROJECT ↗</a></div>
-  </div>
+  <section id="education">
+    <h2>Education</h2>
+    <details class="exp" open><summary>
+      <img class="logo" src="gmit.png" alt="Gargi Memorial Institute of Technology logo">
+      <div><h3>Gargi Memorial Institute of Technology</h3><p class="r">B.Tech in Computer Science &amp; Engineering | Kolkata, WB</p>
+      <div class="when">2023 – 2027 · CGPA 8.29</div></div></summary>
+    </details>
+  </section>
 
-  <div class="entry">
-    <h3>Uptime Monitoring System</h3>
-    <p class="meta">Real-Time Website Availability & Latency Monitoring</p>
-    <ul>
-      <li>Built a monitoring backend on Motia (TypeScript) with BullMQ-managed cron jobs to continuously check site availability and latency.</li>
-      <li>Implemented Server-Sent Events for live status streaming to a dashboard, with configurable failure-threshold alerting via webhook/email.</li>
-      <li>Designed Zod-validated REST APIs for monitor CRUD and persistent state management.</li>
-    </ul>
-    <div class="link-row"><a class="linkbtn" href="https://github.com/Prasad1-S/uptime-monitoring-system">VIEW PROJECT ↗</a></div>
-  </div>
-</section>
+  <section class="cta">
+    <p>Need a backend developer for your next project?</p>
+    <a class="gem" href="mailto:subhojeetprasad123@gmail.com"><span>Get in Touch</span></a>
+  </section>
 
-<section id="publications">
-  <h2>PUBLICATIONS</h2>
-  <div class="entry">
-    <h3>Hierarchical Deep Learning Ensemble Framework for Multi-Class Rice Foliar Disease Diagnosis</h3>
-    <p class="meta">JCMM — Co-Author</p>
-    <ul>
-      <li>Co-authored a deep learning-based ensemble framework for rice leaf disease diagnosis.</li>
-      <li>Conducted comparative analysis of 7 CNN architectures using transfer learning.</li>
-    </ul>
-    <div class="link-row"><a class="linkbtn" href="https://jcmm.co.in/index.php/jcmm/article/view/248">READ PAPER ↗</a></div>
-  </div>
-</section>
-
-<section id="achievements">
-  <h2>ACHIEVEMENTS &amp; CERTIFICATIONS</h2>
-  <ul>
-    <li>Oracle Cloud Infrastructure AI — Associate (October 2025)</li>
-    <li>Python for Data Science, NPTEL — Topper, top 1% (August 2025)</li>
-    <li>Introduction to Machine Learning, NPTEL — Elite (September 2025)</li>
-  </ul>
-</section>
-
-<section id="skills">
-  <h2>SKILLS</h2>
-  <div class="skill-row">
-    <b>PROGRAMMING LANGUAGES</b>
-    Java, Python, SQL, JavaScript
-  </div>
-  <div class="skill-row">
-    <b>BACKEND DEVELOPMENT</b>
-    Node.js, Express.js, Spring Boot, RESTful API Design, Server Side Rendering (SSR)
-  </div>
-  <div class="skill-row">
-    <b>DATABASES</b>
-    PostgreSQL, MySQL
-  </div>
-  <div class="skill-row">
-    <b>CLOUD &amp; AI SERVICES</b>
-    Google Cloud Platform (GCP), Dialogflow, Groq AI, Google ADK
-  </div>
-  <div class="skill-row">
-    <b>DATA ANALYTICS &amp; VISUALIZATION</b>
-    NumPy, Pandas, Matplotlib, Seaborn
-  </div>
-  <div class="skill-row">
-    <b>SYSTEM DESIGN FUNDAMENTALS</b>
-    Database Design, API Design, Caching Basics
-  </div>
-</section>
-
-<section id="education">
-  <h2>EDUCATION</h2>
-  <div class="entry">
-    <h3>Gargi Memorial Institute of Technology, Kolkata, WB</h3>
-    <p class="meta">B.Tech in Computer Science &amp; Engineering — 2023 to 2027 — CGPA 8.29</p>
-  </div>
-</section>
+  <section class="connect">
+    <h2>Let's connect</h2>
+    <p>Find me on these platforms</p>
+    <div class="socials">
+      <a class="gem pearl" href="https://linkedin.com/in/subhojeetprasad" rel="me noopener" aria-label="LinkedIn"><svg class="i f" viewBox="0 0 24 24"><use href="#in"/></svg></a>
+      <a class="gem pearl" href="mailto:subhojeetprasad123@gmail.com" aria-label="Email"><svg class="i" viewBox="0 0 24 24"><use href="#mail"/></svg></a>
+      <a class="gem pearl" href="https://github.com/Prasad1-S" rel="me noopener" aria-label="GitHub"><svg class="i f" viewBox="0 0 24 24"><use href="#gh"/></svg></a>
+    </div>
+  </section>
+</main>
 
 <footer>
-  <p>Last updated September 2026.</p>
   <p>© 2026 Subhojeet Prasad. All Rights Reserved.</p>
-  <a class="btn" href="#top">↑ BACK TO TOP</a>
+  <p>Last updated November 2026.</p>
 </footer>
 
+<button class="gem round" id="top" aria-label="Back to top"><svg class="i" viewBox="0 0 24 24"><use href="#up"/></svg></button>
+
+<script>
+(function(){
+  var t=document.getElementById('top');
+  addEventListener('scroll',function(){t.classList.toggle('show',scrollY>600)},{passive:true});
+  t.onclick=function(){scrollTo({top:0})};
+  document.querySelectorAll('.exp > summary').forEach(function(s){
+    s.addEventListener('click',function(e){if(!e.target.closest('.chev'))e.preventDefault()});
+  });
+})();
+</script>
 </body>
 </html>
